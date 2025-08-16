@@ -1,0 +1,131 @@
+{
+    "2029139293": {
+        "state": "main_menu",
+        "user_info": {
+            "first_name": "Ahmed",
+            "last_name": "Dowedar",
+            "username": "engahmeddowedar"
+        },
+        "last_query_time": 1753104190.090483,
+        "chat_history": [
+            {
+                "role": "user",
+                "parts": [
+                    {
+                        "text": "تقدر تساعدني في اي"
+                    }
+                ]
+            },
+            {
+                "role": "model",
+                "parts": [
+                    {
+                        "text": "أنا آسف، لكنني لا أفهم ما تسأل عنه. هل يمكنك إعادة صياغة سؤالك؟  أحتاج إلى المزيد من المعلومات لأتمكن من مساعدتك.  ما هو الذي تحتاج المساعدة فيه؟\n"
+                    }
+                ]
+            },
+            {
+                "role": "user",
+                "parts": [
+                    {
+                        "text": "تعرف تعمل اي"
+                    }
+                ]
+            },
+            {
+                "role": "user",
+                "parts": [
+                    {
+                        "text": "تعرف تعمل اي"
+                    }
+                ]
+            },
+            {
+                "role": "model",
+                "parts": [
+                    {
+                        "text": "أنا نموذج لغوي كبير، دربتني جوجل.  أستطيع القيام بالعديد من الأشياء، بما في ذلك:\n\n* **الإجابة على الأسئلة:**  يمكنني الإجابة على أسئلتك حول مجموعة واسعة من المواضيع، من التاريخ إلى العلم إلى الثقافة الشعبية.\n* **كتابة النصوص المختلفة:**  يمكنني كتابة القصص والقصائد والمقالات والرسائل البريد الإلكتروني وحتى أكواد البرمجة.\n* **ترجمة اللغات:** يمكنني ترجمة النصوص بين العديد من اللغات.\n* **تلخيص النصوص:** يمكنني تلخيص النصوص الطويلة إلى نقاط رئيسية.\n* **إنشاء محتوى إبداعي:** يمكنني كتابة قصص خيالية، وقصائد، وحتى نكات.\n* **حل المشكلات:**  يمكنني مساعدتك في حل بعض المشكلات البسيطة، مثل تحويل الوحدات أو حساب النسب المئوية.\n\nلكنني لست شخصًا حقيقيًا، ولا أمتلك الوعي أو المشاعر.  لذا،  أخبرني بما تريدني أن أفعل لمساعدتك بشكل أكثر تحديدًا.\n"
+                    }
+                ]
+            },
+            {
+                "role": "user",
+                "parts": [
+                    {
+                        "text": "بتعرف تعمل اي يا عمنا☹️"
+                    }
+                ]
+            },
+            {
+                "role": "model",
+                "parts": [
+                    {
+                        "text": "أنا آسف على سوء الفهم.  أرغب في مساعدتك، لكنني أحتاج إلى معرفة ما الذي تريدني أن أفعله.  هل يمكنك أن تصف لي ما تريد؟  مثال:  \"هل يمكنك تلخيص مقال عن تغير المناخ؟\" أو \"هل يمكنك كتابة قصة قصيرة عن قطة؟\" أو \"هل يمكنك ترجمة هذه الجملة إلى الإنجليزية؟\"\n"
+                    }
+                ]
+            }
+        ],
+        "available_sections": [
+            {
+                "id": "1gIivqbJawUWYTwjU4iubgWpv4w_tH0Zr",
+                "name": "الحاسب الآلي",
+                "mimeType": "application/vnd.google-apps.folder"
+            },
+            {
+                "id": "1MNfJwBZmVqiAqhNFQxWc4sMK9FscsKJh",
+                "name": "الإعلام التربوي",
+                "mimeType": "application/vnd.google-apps.folder"
+            },
+            {
+                "id": "1yqlSXeKcI36Vu44vwBnuCZYNdTHReMJB",
+                "name": "الإقتصاد المنزلي",
+                "mimeType": "application/vnd.google-apps.folder"
+            },
+            {
+                "id": "101iQM-xDEDEOOWoDrZxjtcfqY2z5vSqG",
+                "name": "الفنية",
+                "mimeType": "application/vnd.google-apps.folder"
+            },
+            {
+                "id": "1aqkYMdEV-l1dt2c9x9jpgN5Rnd1qRYtq",
+                "name": "الموسيقى",
+                "mimeType": "application/vnd.google-apps.folder"
+            }
+        ],
+        "available_years": [
+            {
+                "id": "1mHtFArAgCeNucjB4R_ofJMJGeniGCNUT",
+                "name": "الفرقة الاولى",
+                "mimeType": "application/vnd.google-apps.folder"
+            },
+            {
+                "id": "185y-mnFywhce8olLCmdCp-4t_3h8XR3g",
+                "name": "الفرقة الثانية",
+                "mimeType": "application/vnd.google-apps.folder"
+            },
+            {
+                "id": "1YQDNgNLix5KHZpVEiD7w-hAkErVYTMqq",
+                "name": "الفرقة الثالثة",
+                "mimeType": "application/vnd.google-apps.folder"
+            },
+            {
+                "id": "12ycCnwViz3S8B30qubYnHB0WIZ9z2Qmd",
+                "name": "الفرقة الرابعة",
+                "mimeType": "application/vnd.google-apps.folder"
+            }
+        ],
+        "available_semesters": [
+            {
+                "id": "17vCX6aSER4Tdg3GwVoLAyxibtQesC-_p",
+                "name": "الترم الأول",
+                "mimeType": "application/vnd.google-apps.folder"
+            },
+            {
+                "id": "1wNDAlwWjBit4lg6kEGlNlDbMsWd0ByuH",
+                "name": "الترم الثاني",
+                "mimeType": "application/vnd.google-apps.folder"
+            }
+        ],
+        "available_books": []
+    }
+}

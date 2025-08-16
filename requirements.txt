@@ -1,0 +1,9 @@
+python-dotenv
+pyTelegramBotAPI
+requests
+PyMuPDF
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+fuzzywuzzy
+python-Levenshtein
